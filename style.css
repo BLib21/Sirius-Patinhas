@@ -1,0 +1,356 @@
+/* CORES E CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F0E6;
+    color: #263B65;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #101B35;
+    color: #F5F0E6;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #E8C978;
+}
+
+header h1 {
+    color: #E8C978;
+    font-size: 38px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #F5F0E6;
+    font-size: 17px;
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #F5F0E6;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #E8C978;
+}
+
+/* SEÇÃO DE PRODUTOS */
+
+#produtos {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+#produtos > h2 {
+    text-align: center;
+    color: #101B35;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+/* CATEGORIAS DE PRODUTOS */
+
+.categoria-produtos {
+    margin-bottom: 45px;
+}
+
+.categoria-produtos h3 {
+    color: #263B65;
+    font-size: 23px;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #E8C978;
+}
+
+/* GRADE DOS PRODUTOS */
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    justify-items: center;
+    gap: 25px;
+}
+
+/* CARTÕES DOS PRODUTOS */
+
+.produto {
+    width: 100%;
+    max-width: 280px;
+    background-color: #FFFFFF;
+    border: 1px solid #E8C978;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(16, 27, 53, 0.10);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(16, 27, 53, 0.18);
+}
+
+/* IMAGENS DOS PRODUTOS */
+
+.produto img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* NOMES DOS PRODUTOS */
+
+.produto h4 {
+    color: #101B35;
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+/* PREÇOS DOS PRODUTOS */
+
+.produto p {
+    color: #52617A;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* AJUSTES DA SEÇÃO DE CONTATO */
+
+body > h2#contato {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+body > h2#contato ~ p {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* AJUSTES DO CADASTRO E AGENDAMENTO */
+
+#cadastro {
+    margin-top: 35px;
+    padding: 25px 30px 35px;
+}
+
+#cadastro h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+#cadastro h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#cadastro form {
+    margin-top: 15px;
+}
+
+/* AJUSTE DO ESPAÇAMENTO DO CONTATO */
+
+h2#contato {
+    margin-top: 45px;
+    margin-bottom: 18px;
+}
+
+/* INFORMAÇÕES DE CONTATO */
+
+h2#contato + p,
+h2#contato + p ~ p {
+    margin-bottom: 6px;
+}
+
+/* AJUSTE DO ESPAÇAMENTO DO CADASTRO */
+
+#cadastro {
+    margin-top: 0;
+    padding-top: 10px;
+}
+
+#telebusca {
+    margin-top: 35px;
+}
+
+/* Ajuste do tamanho do carrossel */
+#carrosselProdutos {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#carrosselProdutos .carousel-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+
+/* ESTILIZAÇÃO DA SEÇÃO DE SERVIÇOS */
+
+#area-servicos {
+    padding: 25px 30px;
+    margin-top: 30px;
+}
+
+#area-servicos h2 {
+    color: #101B35;
+    margin-bottom: 25px;
+}
+
+#area-servicos h3 {
+    color: #263B65;
+    font-size: 23px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #E8C978;
+}
+
+#area-servicos p {
+    margin: 12px 0;
+    color: #52617A;
+}
+
+#area-servicos ul {
+    margin: 10px 0 20px 25px;
+    color: #52617A;
+}
+
+/* ÁREA DE TELE-BUSCA */
+
+#area-telebusca {
+    max-width: 900px;
+    margin: 35px auto 15px;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E8C978;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(16, 27, 53, 0.10);
+}
+
+#area-telebusca h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #101B35;
+}
+
+#area-telebusca p {
+    margin-bottom: 15px;
+}
+
+#area-telebusca ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+/* ÁREA DE CONTATO */
+
+#area-contato {
+    max-width: 900px;
+    margin: 15px auto 35px;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E8C978;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(16, 27, 53, 0.10);
+}
+
+#area-contato h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #101B35;
+}
+
+#area-contato p {
+    margin-bottom: 10px;
+}
+
+/* Cartão da seção de cadastro e agendamento */
+#cadastro {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #F5F0E6;
+    border: 1px solid #E8C978;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Organização dos campos do formulário */
+#cadastro form label {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+#cadastro form input:not([type="radio"]),
+#cadastro form select,
+#cadastro form textarea {
+    padding: 8px;
+    border: 1px solid #B8A9D9;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#cadastro form input:not([type="radio"]):focus,
+#cadastro form select:focus,
+#cadastro form textarea:focus {
+    outline: 2px solid #263B65;
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #101B35;
+    color: #F5F0E6;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 3px solid #E8C978;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #E8C978;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Melhorar a visibilidade das setas do carrossel */
+#carrosselProdutos .carousel-control-prev-icon,
+#carrosselProdutos .carousel-control-next-icon {
+    background-color: #101B35;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    background-size: 55% 55%;
+}
